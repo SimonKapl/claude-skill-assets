@@ -17,3 +17,5 @@ Speech-to-text model for 25 European languages, including German and English, fo
 The Parakeet model is [nvidia/parakeet-tdt-0.6b-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) by NVIDIA, licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). The int8 ONNX export is from the [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models) project (`sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8`). The files are unchanged.
 
 See [NOTICE](NOTICE) for the full attribution. Each release also contains `NOTICE` and the original model card `MODEL_CARD.md`.
+
+See [NOTICE](NOTICE) for the full attribution. Each release also contains `NOTICE` and the original model card `MODEL_CARD.md`.
